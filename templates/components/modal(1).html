@@ -1,0 +1,90 @@
+<!-- ===== MODALS / OVERLAYS ===== -->
+<!-- Reserved for future modal components -->
+<!-- ===== MODAL: ADD TO PRIORITY QUEUE ===== -->
+<div id="modal-add-priority" class="modal-overlay" style="display:none;">
+    <div class="modal-box">
+        <div class="modal-header">
+            <h3 class="modal-title">Tambah ke Priority Queue</h3>
+            <button class="modal-close" id="modal-priority-close">✕</button>
+        </div>
+        <div class="modal-body">
+            <p class="modal-subtitle">Pilih lagu dan tentukan prioritas (angka lebih besar = diputar lebih dulu)</p>
+
+            <!-- Pilih Lagu -->
+            <div class="modal-field">
+                <label class="modal-label">Pilih Lagu</label>
+                <select id="modal-track-select" class="modal-select">
+                    <option value="">-- Pilih lagu --</option>
+                </select>
+            </div>
+
+            <!-- Input Priority -->
+            <div class="modal-field">
+                <label class="modal-label">Nilai Priority (p)</label>
+                <input type="number" id="modal-priority-input" class="modal-input"
+                       min="1" max="99" value="1" placeholder="Contoh: 3">
+                <span class="modal-hint">p=3 diputar sebelum p=2 dan p=1</span>
+            </div>
+
+            <!-- Preview urutan -->
+            <div class="modal-field">
+                <label class="modal-label">Preview Urutan Putar</label>
+                <div id="modal-play-order" class="modal-play-order">
+                    <span style="color:var(--text-muted);font-size:12px;">Belum ada lagu di queue</span>
+                </div>
+            </div>
+        </div>
+        <div class="modal-footer">
+            <button class="modal-btn-cancel" id="modal-priority-cancel">Batal</button>
+            <button class="modal-btn-confirm" id="modal-priority-confirm">
+                + Tambah ke Priority Queue
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- ===== MODAL: TAMBAH KE REGULAR QUEUE ===== -->
+<div id="modal-add-regular" class="modal-overlay" style="display:none;">
+    <div class="modal-box">
+        <div class="modal-header">
+            <h3 class="modal-title">Tambah ke Regular Queue</h3>
+            <button class="modal-close" id="modal-regular-close">✕</button>
+        </div>
+        <div class="modal-body">
+            <p class="modal-subtitle">Lagu akan ditambahkan ke urutan paling belakang (FIFO)</p>
+
+            <div class="modal-field">
+                <label class="modal-label">Pilih Lagu</label>
+                <select id="modal-regular-track-select" class="modal-select">
+                    <option value="">-- Pilih lagu --</option>
+                </select>
+            </div>
+
+            <!-- Preview -->
+            <div class="modal-field">
+                <label class="modal-label">Urutan Regular Queue saat ini</label>
+                <div id="modal-regular-order" class="modal-play-order">
+                    <span style="color:var(--text-muted);font-size:12px;">Queue kosong</span>
+                </div>
+            </div>
+        </div>
+        <div class="modal-footer">
+            <button class="modal-btn-cancel" id="modal-regular-cancel">Batal</button>
+            <button class="modal-btn-confirm" id="modal-regular-confirm">
+                + Tambah ke Regular Queue
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- ===== NOTIF: QUEUE KOSONG ===== -->
+<div id="empty-queue-modal" class="empty-queue-banner">
+    <span class="empty-queue-icon">⚠</span>
+    <div>
+        <div class="empty-queue-title">Pesan error: Antrian kosong</div>
+        <div class="empty-queue-sub">Tidak ada lagu di queue untuk diputar</div>
+    </div>
+</div>
+
+<!-- ===== TOAST CONTAINER ===== -->
+<div id="toast-container"></div>

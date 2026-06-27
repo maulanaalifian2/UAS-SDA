@@ -1,0 +1,73 @@
+<!-- ===== VIEW: SEARCH ===== -->
+<div id="view-search" class="view">
+    <div class="search-page">
+        <div class="search-hero">
+            <h1 class="search-hero-title">Cari Musik</h1>
+            <p class="search-hero-sub">Temukan lagu, artis, atau genre favoritmu</p>
+            <div class="search-big-bar">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                    <circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="m21 21-4.35-4.35" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                <input type="text" id="search-big-input" placeholder="Ketik nama lagu atau artis..." autocomplete="off">
+                <button class="search-clear-btn" id="search-clear-btn" style="display:none">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                        <line x1="18" y1="6" x2="6" y2="18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        <line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div id="search-results-section" style="display:none">
+            <div class="search-results-header">
+                <span class="search-results-label">Hasil untuk "<span id="search-query-label"></span>"</span>
+                <span class="search-results-count" id="search-results-count">0 ditemukan</span>
+            </div>
+            <div class="search-results-list" id="search-results-list"></div>
+            <div id="search-empty" class="search-empty" style="display:none">
+                <div class="search-empty-icon">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                        <circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="1"/>
+                        <path d="m21 21-4.35-4.35" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <p class="search-empty-title">Tidak ditemukan</p>
+                <p class="search-empty-sub">Coba kata kunci yang berbeda</p>
+            </div>
+        </div>
+
+        <div id="search-browse-section">
+            <div class="search-section-label">Browse Kategori</div>
+            <div class="browse-grid">
+                <div class="browse-card" style="--card-color: #7c3aed;" data-genre="cyberpunk">
+                    <span class="browse-card-label">Cyberpunk</span>
+                    <div class="browse-card-icon">⚡</div>
+                </div>
+                <div class="browse-card" style="--card-color: #0891b2;" data-genre="synthwave">
+                    <span class="browse-card-label">Synthwave</span>
+                    <div class="browse-card-icon">🌊</div>
+                </div>
+                <div class="browse-card" style="--card-color: #059669;" data-genre="ambient">
+                    <span class="browse-card-label">Ambient</span>
+                    <div class="browse-card-icon">🌿</div>
+                </div>
+                <div class="browse-card" style="--card-color: #d97706;" data-genre="electronic">
+                    <span class="browse-card-label">Electronic</span>
+                    <div class="browse-card-icon">🎛️</div>
+                </div>
+                <div class="browse-card" style="--card-color: #dc2626;" data-genre="lofi">
+                    <span class="browse-card-label">Lo-Fi</span>
+                    <div class="browse-card-icon">🎧</div>
+                </div>
+                <div class="browse-card" style="--card-color: #9333ea;" data-genre="all">
+                    <span class="browse-card-label">Semua</span>
+                    <div class="browse-card-icon">🎵</div>
+                </div>
+            </div>
+
+            <div class="search-section-label" style="margin-top:32px;">Semua Lagu</div>
+            <div class="search-all-tracks" id="search-all-tracks"></div>
+        </div>
+    </div>
+</div>
